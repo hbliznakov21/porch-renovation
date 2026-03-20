@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Porch Renovation — Bliznakov Residence, Zoersel</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: #f5f5f0;
+    color: #2c2c2c;
+    line-height: 1.6;
+  }
+
+  /* --- HERO --- */
+  .hero {
+    background: linear-gradient(135deg, #3a3a3a 0%, #1a1a1a 100%);
+    color: white;
+    padding: 80px 40px;
+    text-align: center;
+  }
+  .hero h1 {
+    font-size: 3em;
+    font-weight: 300;
+    letter-spacing: 0.05em;
+    margin-bottom: 10px;
+  }
+  .hero .subtitle {
+    font-size: 1.2em;
+    font-weight: 300;
+    color: #b0b0a8;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .hero .dims {
+    margin-top: 30px;
+    font-size: 1em;
+    color: #888;
+  }
+  .hero .dims span {
+    color: #d4a76a;
+    font-weight: 500;
+  }
+
+  /* --- SECTIONS --- */
+  section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 40px;
+  }
+  h2 {
+    font-size: 1.8em;
+    font-weight: 300;
+    letter-spacing: 0.03em;
+    margin-bottom: 30px;
+    color: #3a3a3a;
+    border-bottom: 2px solid #d4a76a;
+    padding-bottom: 10px;
+    display: inline-block;
+  }
+  h3 {
+    font-size: 1.1em;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #4a4a4a;
+  }
+
+  /* --- COLOR PALETTE --- */
+  .palette-section {
+    background: white;
+  }
+  .palette {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  .swatch {
+    flex: 1;
+    min-width: 150px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  }
+  .swatch .color {
+    height: 120px;
+  }
+  .swatch .label {
+    padding: 15px;
+    background: white;
+  }
+  .swatch .label .name {
+    font-weight: 600;
+    font-size: 0.9em;
+  }
+  .swatch .label .desc {
+    font-size: 0.8em;
+    color: #888;
+    margin-top: 4px;
+  }
+
+  /* --- FLOOR PLAN --- */
+  .floorplan-section {
+    background: #f5f5f0;
+  }
+  .floorplan-container {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .floorplan-svg {
+    flex: 1.4;
+    min-width: 500px;
+  }
+  .floorplan-legend {
+    flex: 0.6;
+    min-width: 250px;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    font-size: 0.95em;
+  }
+  .legend-dot {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    flex-shrink: 0;
+  }
+
+  /* --- CONCEPT CARDS --- */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    margin-top: 20px;
+  }
+  .card {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  }
+  .card .icon {
+    font-size: 2em;
+    margin-bottom: 15px;
+  }
+  .card p {
+    font-size: 0.95em;
+    color: #666;
+    margin-top: 8px;
+  }
+  .card .spec {
+    margin-top: 12px;
+    font-size: 0.85em;
+    color: #999;
+    border-top: 1px solid #eee;
+    padding-top: 12px;
+  }
+
+  /* --- CROSS SECTION --- */
+  .cross-section {
+    background: white;
+  }
+
+  /* --- BUDGET --- */
+  .budget-section {
+    background: #f5f5f0;
+  }
+  .budget-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 0.95em;
+  }
+  .budget-table th {
+    text-align: left;
+    padding: 14px 16px;
+    background: #3a3a3a;
+    color: white;
+    font-weight: 500;
+  }
+  .budget-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #e8e8e4;
+  }
+  .budget-table tr:nth-child(even) {
+    background: white;
+  }
+  .budget-table .total {
+    font-weight: 700;
+    background: #d4a76a !important;
+    color: white;
+  }
+  .budget-table .recommended {
+    background: #e8f0e8 !important;
+  }
+  .rec-badge {
+    display: inline-block;
+    background: #4a8c5c;
+    color: white;
+    font-size: 0.7em;
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin-left: 8px;
+    font-weight: 600;
+  }
+
+  /* --- TIMELINE --- */
+  .timeline-section {
+    background: white;
+  }
+  .timeline {
+    position: relative;
+    margin-top: 30px;
+    padding-left: 30px;
+  }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 8px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: #d4a76a;
+    border-radius: 2px;
+  }
+  .timeline-item {
+    position: relative;
+    margin-bottom: 30px;
+    padding-left: 20px;
+  }
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -26px;
+    top: 6px;
+    width: 14px;
+    height: 14px;
+    background: #d4a76a;
+    border-radius: 50%;
+    border: 3px solid #f5f5f0;
+  }
+  .timeline-item .date {
+    font-size: 0.8em;
+    font-weight: 600;
+    color: #d4a76a;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .timeline-item .title {
+    font-weight: 600;
+    margin-top: 4px;
+  }
+  .timeline-item .desc {
+    font-size: 0.9em;
+    color: #888;
+    margin-top: 2px;
+  }
+
+  /* --- FURNITURE --- */
+  .furniture-section {
+    background: #f5f5f0;
+  }
+  .furniture-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+  }
+  .furniture-item {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  }
+  .furniture-item .qty {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: #d4a76a;
+  }
+  .furniture-item .fname {
+    font-weight: 600;
+    margin-top: 8px;
+  }
+  .furniture-item .fdesc {
+    font-size: 0.85em;
+    color: #888;
+    margin-top: 6px;
+  }
+
+  /* --- DECISIONS --- */
+  .decisions-section {
+    background: white;
+  }
+  .decision {
+    background: #fafaf6;
+    border-left: 4px solid #d4a76a;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+    border-radius: 0 8px 8px 0;
+  }
+  .decision .q {
+    font-weight: 600;
+    color: #3a3a3a;
+    margin-bottom: 6px;
+  }
+  .decision .a {
+    color: #4a8c5c;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .decision .why {
+    font-size: 0.9em;
+    color: #777;
+    line-height: 1.6;
+  }
+  .decision .rejected {
+    font-size: 0.85em;
+    color: #b55;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid #e8e4e0;
+  }
+
+  /* --- SPECS --- */
+  .specs-section {
+    background: #f5f5f0;
+  }
+  .spec-group {
+    background: white;
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  }
+  .spec-group h3 {
+    font-size: 1.15em;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #eee;
+  }
+  .spec-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0ec;
+    font-size: 0.93em;
+  }
+  .spec-row:last-child { border-bottom: none; }
+  .spec-row .label { color: #888; flex: 0.4; }
+  .spec-row .value { font-weight: 500; flex: 0.6; }
+
+  /* --- TIPS --- */
+  .tips-section {
+    background: white;
+  }
+  .tip-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+  }
+  .tip {
+    background: #f8f7f3;
+    border-radius: 10px;
+    padding: 22px;
+  }
+  .tip h4 {
+    font-size: 0.95em;
+    color: #3a3a3a;
+    margin-bottom: 8px;
+  }
+  .tip p {
+    font-size: 0.88em;
+    color: #777;
+    line-height: 1.6;
+  }
+  .tip.warning {
+    background: #fff5f0;
+    border-left: 3px solid #d44a4a;
+  }
+  .tip.pro {
+    background: #f0f8f0;
+    border-left: 3px solid #4a8c5c;
+  }
+
+  /* --- CONTRACTOR Q --- */
+  .contractor-section {
+    background: #f5f5f0;
+  }
+  .checklist {
+    list-style: none;
+    padding: 0;
+    margin-top: 16px;
+  }
+  .checklist li {
+    padding: 10px 0 10px 32px;
+    position: relative;
+    font-size: 0.95em;
+    border-bottom: 1px solid #e8e4e0;
+  }
+  .checklist li::before {
+    content: '\2610';
+    position: absolute;
+    left: 0;
+    font-size: 1.2em;
+    color: #d4a76a;
+  }
+
+  /* --- NEXT STEPS --- */
+  .next-section {
+    background: linear-gradient(135deg, #3a3a3a 0%, #1a1a1a 100%);
+    color: white;
+    text-align: center;
+    padding: 60px 40px;
+  }
+  .next-section h2 {
+    color: white;
+    border-bottom-color: #d4a76a;
+  }
+  .steps {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+  }
+  .step {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 12px;
+    padding: 24px;
+    width: 220px;
+    text-align: center;
+  }
+  .step .num {
+    font-size: 2em;
+    font-weight: 700;
+    color: #d4a76a;
+  }
+  .step .stitle {
+    font-weight: 600;
+    margin-top: 8px;
+  }
+  .step .sdesc {
+    font-size: 0.85em;
+    color: #aaa;
+    margin-top: 6px;
+  }
+
+  /* --- FOOTER --- */
+  footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 0.8em;
+    color: #aaa;
+  }
+
+  /* --- RESPONSIVE --- */
+  @media (max-width: 768px) {
+    .hero h1 { font-size: 2em; }
+    section { padding: 40px 20px; }
+    .floorplan-svg { min-width: 100%; }
+    .floorplan-legend { min-width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Porch Renovation</h1>
+  <div class="subtitle">Bliznakov Residence &bull; Zoersel</div>
+  <div class="dims">
+    East wall <span>4.80m</span> &times; South wall <span>3.80m</span> &nbsp;&bull;&nbsp; <span>18.2 m&sup2;</span> &nbsp;&bull;&nbsp; Ceiling height <span>3.33m</span>
+  </div>
+</div>
+
+<!-- DESIGN VISION -->
+<section>
+  <h2>The Vision</h2>
+  <p style="font-size: 1.15em; color: #555; max-width: 700px; line-height: 1.8;">
+    Transform the unused corner porch into an <strong>all-season outdoor living room</strong> — a place where the family eats dinner on a rainy Tuesday, where Hristo has morning coffee at the bar overlooking the garden, where 8 friends gather on a summer evening under open skies with the louvers wide open.
+  </p>
+  <p style="font-size: 1em; color: #888; margin-top: 15px; max-width: 700px;">
+    Open when you want it open. Protected when the Belgian weather says otherwise. No compromise.
+  </p>
+</section>
+
+<!-- COLOR PALETTE -->
+<section class="palette-section">
+  <h2>Material & Color Palette</h2>
+  <div class="palette">
+    <div class="swatch">
+      <div class="color" style="background: #4a4a4a;"></div>
+      <div class="label">
+        <div class="name">Anthracite RAL 7016</div>
+        <div class="desc">Pergola frame, chair frames, heaters</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="color" style="background: #c8c0b4;"></div>
+      <div class="label">
+        <div class="name">Light Grey</div>
+        <div class="desc">Porcelain floor tiles, 80&times;80cm</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="color" style="background: #f2efe8;"></div>
+      <div class="label">
+        <div class="name">White RAL 9010</div>
+        <div class="desc">Rendered west wall</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="color" style="background: #b5895a;"></div>
+      <div class="label">
+        <div class="name">Natural Teak / Iroko</div>
+        <div class="desc">Coffee bar ledge, dining table top</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="color" style="background: #a39484;"></div>
+      <div class="label">
+        <div class="name">Warm Taupe</div>
+        <div class="desc">Chair cushions, soft furnishings</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="color" style="background: #9e6b4a; background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%224%22 height=%224%22><rect width=%224%22 height=%224%22 fill=%22%239e6b4a%22/><rect width=%221%22 height=%221%22 x=%221%22 y=%221%22 fill=%22%23a8764f%22/></svg>'); background-size: 8px 8px;"></div>
+      <div class="label">
+        <div class="name">Existing Brick</div>
+        <div class="desc">House walls — warm contrast to modern elements</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOOR PLAN -->
+<section class="floorplan-section">
+  <h2>Floor Plan Layout</h2>
+  <div class="floorplan-container">
+    <div class="floorplan-svg">
+      <svg viewBox="0 0 520 680" xmlns="http://www.w3.org/2000/svg" style="width: 100%; max-width: 520px;">
+        <!-- Background — 3.80m wide (E-W) x 4.80m deep (N-S) -->
+        <rect x="50" y="50" width="380" height="480" rx="2" fill="#e8e6e0" stroke="#aaa" stroke-width="1.5"/>
+
+        <!-- Floor tiles pattern -->
+        <defs>
+          <pattern id="tiles" x="50" y="50" width="40" height="40" patternUnits="userSpaceOnUse">
+            <rect width="40" height="40" fill="#d8d4cc"/>
+            <rect x="0.5" y="0.5" width="39" height="39" fill="#e2dfd8" rx="1"/>
+          </pattern>
+        </defs>
+        <rect x="50" y="50" width="380" height="480" fill="url(#tiles)"/>
+
+        <!-- SOUTH WALL (house, 3.80m) — bottom -->
+        <rect x="46" y="526" width="388" height="16" rx="2" fill="#9e6b4a"/>
+        <!-- French window on south wall — toward east/SE corner -->
+        <rect x="270" y="526" width="140" height="16" rx="2" fill="#c0d4e8" stroke="#7a9ab8" stroke-width="1.5"/>
+        <text x="240" y="560" text-anchor="middle" font-size="12" fill="#666" font-weight="500">SOUTH WALL (3.80m) — French window toward SE corner</text>
+        <text x="340" y="538" text-anchor="middle" font-size="9" fill="#7a9ab8" font-weight="600">FRENCH WINDOW &rarr; LIVING</text>
+        <!-- French window opening arc -->
+        <rect x="270" y="542" width="140" height="40" rx="1" fill="none" stroke="#7a9ab8" stroke-width="1" stroke-dasharray="4,3"/>
+        <text x="340" y="568" text-anchor="middle" font-size="8" fill="#999">keep clear for opening</text>
+
+        <!-- EAST WALL (house, 4.80m) — right -->
+        <rect x="426" y="46" width="16" height="496" rx="2" fill="#9e6b4a"/>
+        <text x="458" y="300" text-anchor="middle" font-size="13" fill="#666" font-weight="500" transform="rotate(90, 458, 300)">EAST WALL (4.80m) — KEUKEN behind</text>
+
+        <!-- WEST LOW WALL — left (4.80m long) -->
+        <rect x="42" y="50" width="16" height="480" rx="2" fill="#f2efe8" stroke="#ccc" stroke-width="1"/>
+        <!-- Teak ledge on top of wall -->
+        <rect x="38" y="50" width="24" height="480" rx="2" fill="none" stroke="#b5895a" stroke-width="2" stroke-dasharray="8,4"/>
+        <text x="18" y="300" text-anchor="middle" font-size="12" fill="#b5895a" font-weight="600" transform="rotate(-90, 18, 300)">COFFEE BAR LEDGE (teak, 40cm) — 4.80m long</text>
+
+        <!-- North open side (3.80m) — top -->
+        <line x1="50" y1="50" x2="430" y2="50" stroke="#4a4a4a" stroke-width="2" stroke-dasharray="12,6"/>
+        <text x="240" y="38" text-anchor="middle" font-size="13" fill="#4a4a4a" font-weight="500">NORTH — open 3.80m (zip screen)</text>
+
+        <!-- West open side label -->
+        <text x="-15" y="300" text-anchor="middle" font-size="13" fill="#4a4a4a" font-weight="500" transform="rotate(-90, -15, 300)">WEST — open 4.80m (wall + zip screen above)</text>
+
+        <!-- Pergola posts -->
+        <rect x="42" y="42" width="20" height="20" rx="3" fill="#4a4a4a"/>
+        <rect x="418" y="42" width="20" height="20" rx="3" fill="#4a4a4a"/>
+        <text x="52" y="80" text-anchor="middle" font-size="9" fill="#4a4a4a">POST</text>
+        <text x="428" y="80" text-anchor="middle" font-size="9" fill="#4a4a4a">POST</text>
+
+        <!-- DINING TABLE — rotated: 100cm wide (E-W) x 180cm long (N-S) -->
+        <rect x="130" y="120" width="120" height="220" rx="6" fill="#b5895a" opacity="0.7" stroke="#8a6540" stroke-width="1.5"/>
+        <text x="190" y="220" text-anchor="middle" font-size="14" fill="#5a3a20" font-weight="600">DINING</text>
+        <text x="190" y="240" text-anchor="middle" font-size="14" fill="#5a3a20" font-weight="600">TABLE</text>
+        <text x="190" y="260" text-anchor="middle" font-size="10" fill="#7a5a3a">100 &times; 180cm</text>
+        <text x="190" y="275" text-anchor="middle" font-size="9" fill="#7a5a3a">(ext. 240cm)</text>
+
+        <!-- Chairs — west side (3 chairs) -->
+        <rect x="108" y="145" width="20" height="36" rx="8" fill="#5a5a5a" opacity="0.6"/>
+        <rect x="108" y="210" width="20" height="36" rx="8" fill="#5a5a5a" opacity="0.6"/>
+        <rect x="108" y="275" width="20" height="36" rx="8" fill="#5a5a5a" opacity="0.6"/>
+        <!-- Chairs — east side (3 chairs) -->
+        <rect x="252" y="145" width="20" height="36" rx="8" fill="#5a5a5a" opacity="0.6"/>
+        <rect x="252" y="210" width="20" height="36" rx="8" fill="#5a5a5a" opacity="0.6"/>
+        <rect x="252" y="275" width="20" height="36" rx="8" fill="#5a5a5a" opacity="0.6"/>
+        <!-- Head chairs (for extended, dashed) -->
+        <rect x="165" y="95" width="50" height="20" rx="8" fill="#5a5a5a" opacity="0.3" stroke="#5a5a5a" stroke-width="0.5" stroke-dasharray="3,3"/>
+        <rect x="165" y="345" width="50" height="20" rx="8" fill="#5a5a5a" opacity="0.3" stroke="#5a5a5a" stroke-width="0.5" stroke-dasharray="3,3"/>
+
+        <!-- BAR STOOLS along west wall (2 stools) -->
+        <circle cx="78" cy="180" r="14" fill="#5a5a5a" opacity="0.5" stroke="#b5895a" stroke-width="1.5"/>
+        <circle cx="78" cy="250" r="14" fill="#5a5a5a" opacity="0.5" stroke="#b5895a" stroke-width="1.5"/>
+        <text x="78" y="290" text-anchor="middle" font-size="10" fill="#b5895a" font-weight="500">BAR</text>
+        <text x="78" y="302" text-anchor="middle" font-size="10" fill="#b5895a" font-weight="500">STOOLS</text>
+
+        <!-- Kitchen door on east wall — near SE corner -->
+        <rect x="418" y="460" width="8" height="56" rx="2" fill="#c0d4e8" stroke="#7a9ab8" stroke-width="1"/>
+        <rect x="428" y="460" width="30" height="56" rx="1" fill="none" stroke="#7a9ab8" stroke-width="1" stroke-dasharray="4,3"/>
+        <text x="452" y="485" text-anchor="middle" font-size="8" fill="#7a9ab8" transform="rotate(90, 452, 485)">DOOR &rarr; KEUKEN</text>
+
+        <!-- BBQ on east wall — near kitchen door -->
+        <rect x="360" y="380" width="55" height="65" rx="4" fill="#666" opacity="0.5" stroke="#555" stroke-width="1"/>
+        <text x="387" y="418" text-anchor="middle" font-size="11" fill="white" font-weight="500">BBQ</text>
+
+        <!-- IR Heaters on EAST wall — upper section -->
+        <rect x="416" y="195" width="10" height="40" rx="2" fill="#d44a4a" opacity="0.7"/>
+        <rect x="416" y="290" width="10" height="40" rx="2" fill="#d44a4a" opacity="0.7"/>
+        <text x="400" y="210" text-anchor="end" font-size="8" fill="#d44a4a">IR</text>
+        <text x="400" y="220" text-anchor="end" font-size="8" fill="#d44a4a">HEATER</text>
+        <text x="400" y="305" text-anchor="end" font-size="8" fill="#d44a4a">IR</text>
+        <text x="400" y="315" text-anchor="end" font-size="8" fill="#d44a4a">HEATER</text>
+
+        <!-- Lounge chair — NE corner (away from door traffic) -->
+        <rect x="330" y="65" width="65" height="55" rx="12" fill="#a39484" opacity="0.5" stroke="#8a7a6a" stroke-width="1"/>
+        <text x="362" y="97" text-anchor="middle" font-size="9" fill="#5a4a3a" font-weight="500">LOUNGE</text>
+
+        <!-- Outdoor sockets on east wall near BBQ -->
+        <rect x="420" y="365" width="6" height="12" rx="1" fill="#ffd700" opacity="0.6"/>
+        <text x="410" y="369" text-anchor="end" font-size="7" fill="#b8960a">SOCKET</text>
+
+        <!-- Dimensions -->
+        <!-- Width (3.80m E-W) — bottom -->
+        <line x1="50" y1="610" x2="430" y2="610" stroke="#999" stroke-width="1"/>
+        <line x1="50" y1="605" x2="50" y2="615" stroke="#999" stroke-width="1"/>
+        <line x1="430" y1="605" x2="430" y2="615" stroke="#999" stroke-width="1"/>
+        <text x="240" y="628" text-anchor="middle" font-size="13" fill="#666" font-weight="600">3.80 m</text>
+
+        <!-- Height (4.80m N-S) — right -->
+        <line x1="480" y1="50" x2="480" y2="530" stroke="#999" stroke-width="1"/>
+        <line x1="475" y1="50" x2="485" y2="50" stroke="#999" stroke-width="1"/>
+        <line x1="475" y1="530" x2="485" y2="530" stroke="#999" stroke-width="1"/>
+        <text x="498" y="295" text-anchor="middle" font-size="13" fill="#666" font-weight="600" transform="rotate(90, 498, 295)">4.80 m</text>
+
+        <!-- Compass -->
+        <g transform="translate(80, 620)">
+          <circle cx="0" cy="0" r="18" fill="none" stroke="#ccc" stroke-width="1"/>
+          <text x="0" y="-8" text-anchor="middle" font-size="10" fill="#d44a4a" font-weight="700">N</text>
+          <text x="0" y="16" text-anchor="middle" font-size="8" fill="#999">S</text>
+          <text x="-13" y="4" text-anchor="middle" font-size="8" fill="#999">W</text>
+          <text x="13" y="4" text-anchor="middle" font-size="8" fill="#999">E</text>
+          <polygon points="0,-6 -3,2 3,2" fill="#d44a4a"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="floorplan-legend">
+      <h3>Legend</h3>
+      <div class="legend-item">
+        <div class="legend-dot" style="background: #9e6b4a;"></div>
+        <span>House walls (existing brick)</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-dot" style="background: #c0d4e8; border: 2px solid #7a9ab8;"></div>
+        <span>French window (south wall) + single door (east wall)</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-dot" style="background: #f2efe8; border: 2px solid #ccc;"></div>
+        <span>New low wall (90cm, rendered white)</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-dot" style="background: #b5895a;"></div>
+        <span>Teak / wood elements</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-dot" style="background: #4a4a4a;"></div>
+        <span>Anthracite pergola posts</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-dot" style="background: #5a5a5a; opacity: 0.6;"></div>
+        <span>Chairs (solid = standard, dashed = extension)</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-dot" style="background: #d44a4a; opacity: 0.7;"></div>
+        <span>Infrared heaters (east wall, upper section)</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-dot" style="background: #a39484; opacity: 0.5;"></div>
+        <span>Lounge accent chair</span>
+      </div>
+      <br/>
+      <h3>Key Distances</h3>
+      <p style="font-size: 0.9em; color: #666; margin-bottom: 8px;">Table to west wall: ~80cm (bar stools + passage)</p>
+      <p style="font-size: 0.9em; color: #666; margin-bottom: 8px;">Table to east wall: ~110cm (passage to BBQ/door)</p>
+      <p style="font-size: 0.9em; color: #666; margin-bottom: 8px;">Table to north edge: ~70cm (garden entry)</p>
+      <p style="font-size: 0.9em; color: #666; margin-bottom: 8px;">French window zone: ~120cm kept clear</p>
+      <p style="font-size: 0.9em; color: #666; margin-bottom: 8px;">Coffee bar ledge: 40cm deep &times; 4.80m long</p>
+    </div>
+  </div>
+</section>
+
+<!-- CROSS SECTION VIEW -->
+<section class="cross-section">
+  <h2>Side View — West to East</h2>
+  <svg viewBox="0 0 700 350" xmlns="http://www.w3.org/2000/svg" style="width: 100%; max-width: 700px;">
+    <!-- Sky -->
+    <rect x="0" y="0" width="700" height="350" fill="#f0f4f8"/>
+
+    <!-- Ground -->
+    <rect x="0" y="280" width="700" height="70" fill="#c8c4b8"/>
+    <text x="350" y="320" text-anchor="middle" font-size="12" fill="#888">GARDEN</text>
+
+    <!-- House wall (east side) -->
+    <rect x="540" y="40" width="100" height="240" fill="#9e6b4a" rx="2"/>
+    <text x="590" y="160" text-anchor="middle" font-size="12" fill="white" font-weight="500">HOUSE</text>
+
+    <!-- Existing roof -->
+    <polygon points="480,40 590,10 700,40" fill="#b8856a" stroke="#8a6040" stroke-width="1"/>
+    <rect x="540" y="38" width="160" height="6" fill="#8a6040"/>
+
+    <!-- Pergola roof -->
+    <rect x="80" y="68" width="464" height="8" rx="2" fill="#4a4a4a"/>
+    <!-- Louvers -->
+    <line x1="120" y1="68" x2="130" y2="76" stroke="#666" stroke-width="2"/>
+    <line x1="160" y1="68" x2="170" y2="76" stroke="#666" stroke-width="2"/>
+    <line x1="200" y1="68" x2="210" y2="76" stroke="#666" stroke-width="2"/>
+    <line x1="240" y1="68" x2="250" y2="76" stroke="#666" stroke-width="2"/>
+    <line x1="280" y1="68" x2="290" y2="76" stroke="#666" stroke-width="2"/>
+    <line x1="320" y1="68" x2="330" y2="76" stroke="#666" stroke-width="2"/>
+    <line x1="360" y1="68" x2="370" y2="76" stroke="#666" stroke-width="2"/>
+    <line x1="400" y1="68" x2="410" y2="76" stroke="#666" stroke-width="2"/>
+    <line x1="440" y1="68" x2="450" y2="76" stroke="#666" stroke-width="2"/>
+    <line x1="480" y1="68" x2="490" y2="76" stroke="#666" stroke-width="2"/>
+    <text x="300" y="60" text-anchor="middle" font-size="11" fill="#4a4a4a" font-weight="600">LOUVERED PERGOLA ROOF (motorized)</text>
+
+    <!-- LED strip in pergola -->
+    <rect x="100" y="76" width="430" height="2" fill="#ffd700" opacity="0.6"/>
+    <text x="315" y="92" text-anchor="middle" font-size="9" fill="#b8960a">LED LIGHTING</text>
+
+    <!-- Pergola post (west) -->
+    <rect x="80" y="68" width="14" height="212" rx="2" fill="#4a4a4a"/>
+
+    <!-- Low wall -->
+    <rect x="68" y="180" width="18" height="100" fill="#f2efe8" stroke="#ccc" stroke-width="1"/>
+    <!-- Teak ledge -->
+    <rect x="62" y="175" width="32" height="8" rx="2" fill="#b5895a"/>
+    <text x="48" y="150" text-anchor="end" font-size="10" fill="#b5895a" font-weight="500">TEAK LEDGE</text>
+    <line x1="50" y1="153" x2="68" y2="175" stroke="#b5895a" stroke-width="0.5"/>
+
+    <!-- Zip screen (west, retracted position shown as dotted) -->
+    <rect x="80" y="68" width="3" height="10" fill="#4a4a4a"/>
+    <line x1="81" y1="78" x2="81" y2="175" stroke="#4a4a4a" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="40" y="120" text-anchor="end" font-size="9" fill="#4a4a4a">ZIP SCREEN</text>
+    <text x="40" y="132" text-anchor="end" font-size="8" fill="#999">(retracted)</text>
+    <line x1="42" y1="125" x2="78" y2="120" stroke="#999" stroke-width="0.5"/>
+
+    <!-- Floor -->
+    <rect x="80" y="268" width="460" height="12" rx="1" fill="#d8d4cc" stroke="#bbb" stroke-width="0.5"/>
+    <text x="310" y="265" text-anchor="middle" font-size="10" fill="#888">PORCELAIN TILES on SCREED on CONCRETE</text>
+
+    <!-- Bar stool -->
+    <rect x="100" y="218" width="20" height="50" rx="3" fill="#5a5a5a" opacity="0.4"/>
+    <circle cx="110" cy="213" r="8" fill="#5a5a5a" opacity="0.4"/>
+    <text x="110" y="200" text-anchor="middle" font-size="9" fill="#666">STOOL</text>
+
+    <!-- Table + chairs in middle -->
+    <rect x="220" y="230" width="120" height="6" rx="2" fill="#b5895a" opacity="0.7"/>
+    <rect x="220" y="236" width="4" height="32" fill="#4a4a4a" opacity="0.5"/>
+    <rect x="336" y="236" width="4" height="32" fill="#4a4a4a" opacity="0.5"/>
+    <text x="280" y="225" text-anchor="middle" font-size="10" fill="#8a6540">DINING TABLE</text>
+
+    <!-- Chair -->
+    <rect x="180" y="228" width="20" height="40" rx="3" fill="#5a5a5a" opacity="0.3"/>
+    <rect x="360" y="228" width="20" height="40" rx="3" fill="#5a5a5a" opacity="0.3"/>
+
+    <!-- IR Heater on east wall (moved from south due to French window) -->
+    <rect x="530" y="130" width="10" height="30" rx="2" fill="#d44a4a" opacity="0.7"/>
+    <!-- Heat waves -->
+    <path d="M525,140 Q510,145 520,150 Q505,155 515,160 Q500,165 510,170" stroke="#d44a4a" stroke-width="1" fill="none" opacity="0.4"/>
+    <text x="518" y="120" text-anchor="end" font-size="9" fill="#d44a4a">IR HEATER</text>
+    <text x="518" y="130" text-anchor="end" font-size="8" fill="#999">(on east wall)</text>
+
+    <!-- Door to Living -->
+    <rect x="540" y="195" width="6" height="60" fill="#c0d4e8"/>
+    <text x="565" y="225" text-anchor="middle" font-size="9" fill="#7a9ab8">DOOR</text>
+    <text x="565" y="237" text-anchor="middle" font-size="8" fill="#999">&rarr; Keuken</text>
+
+    <!-- Height dimension -->
+    <line x1="30" y1="68" x2="30" y2="268" stroke="#999" stroke-width="1"/>
+    <line x1="25" y1="68" x2="35" y2="68" stroke="#999" stroke-width="1"/>
+    <line x1="25" y1="268" x2="35" y2="268" stroke="#999" stroke-width="1"/>
+    <text x="25" y="175" text-anchor="middle" font-size="11" fill="#666" font-weight="600" transform="rotate(-90, 25, 175)">~3.00m clear</text>
+
+    <!-- Wall height label -->
+    <line x1="50" y1="180" x2="50" y2="268" stroke="#b5895a" stroke-width="1"/>
+    <line x1="45" y1="180" x2="55" y2="180" stroke="#b5895a" stroke-width="1"/>
+    <line x1="45" y1="268" x2="55" y2="268" stroke="#b5895a" stroke-width="1"/>
+    <text x="58" y="228" text-anchor="start" font-size="10" fill="#b5895a" font-weight="500">90cm</text>
+
+    <!-- Step at door -->
+    <rect x="522" y="268" width="18" height="6" fill="#d8d4cc" stroke="#bbb" stroke-width="0.5"/>
+    <text x="510" y="260" text-anchor="end" font-size="8" fill="#999">~18cm step</text>
+  </svg>
+</section>
+
+<!-- KEY FEATURES -->
+<section>
+  <h2>Key Features</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="icon" style="color: #4a4a4a;">&#9638;</div>
+      <h3>Bioclimatic Louvered Roof</h3>
+      <p>Motorized aluminium louvers rotate 0–150°. Fully waterproof when closed, full open sky when open. Rain & wind sensors auto-close in bad weather.</p>
+      <div class="spec">Renson Camargue (high-end) or Brustor B-200 (mid-range)</div>
+    </div>
+    <div class="card">
+      <div class="icon" style="color: #f2efe8;">&#9632;</div>
+      <h3>West Wall + Coffee Bar</h3>
+      <p>90cm rendered wall (4.80m long) blocks permanent wind at sitting level. 40cm teak ledge on top serves as coffee bar — morning espresso facing the garden. 2 bar stools.</p>
+      <div class="spec">Rendered white RAL 9010 + oiled teak/iroko ledge</div>
+    </div>
+    <div class="card">
+      <div class="icon" style="color: #7a9ab8;">&#9641;</div>
+      <h3>Retractable Zip Screens</h3>
+      <p>West side: transparent PVC (see-through rain protection above the wall). North side: mesh screen for wind. Both motorized, invisible when retracted.</p>
+      <div class="spec">Zip-guided = no flapping in wind</div>
+    </div>
+    <div class="card">
+      <div class="icon" style="color: #c8c0b4;">&#9641;</div>
+      <h3>Porcelain Floor</h3>
+      <p>Large format 80x80cm tiles in light grey concrete look. Frost-proof, anti-slip R11. Laid on leveled screed over existing concrete. Built-in drainage slope.</p>
+      <div class="spec">30+ year lifespan, virtually zero maintenance</div>
+    </div>
+    <div class="card">
+      <div class="icon" style="color: #d44a4a;">&#10038;</div>
+      <h3>Infrared Heating</h3>
+      <p>2x 2000W wall-mounted IR panels on the east wall (moved from south wall due to French window). Extends usable season from April through October. Instant heat — no warm-up time.</p>
+      <div class="spec">Burda Term2000 or Solamagic ECO+</div>
+    </div>
+    <div class="card">
+      <div class="icon" style="color: #ffd700;">&#9788;</div>
+      <h3>Integrated Lighting</h3>
+      <p>Warm white LED strips (2700K) built into the pergola frame. Dimmable. Plus LED step lighting under the door step for safe night access.</p>
+      <div class="spec">Remote or app controlled</div>
+    </div>
+  </div>
+</section>
+
+<!-- FURNITURE -->
+<section class="furniture-section">
+  <h2>Furniture Plan</h2>
+  <div class="furniture-grid">
+    <div class="furniture-item">
+      <div class="qty">1</div>
+      <div class="fname">Extendable Dining Table</div>
+      <div class="fdesc">Teak top + anthracite aluminium legs<br/>180cm → 240cm (seats 6–8)</div>
+    </div>
+    <div class="furniture-item">
+      <div class="qty">6</div>
+      <div class="fname">Dining Chairs</div>
+      <div class="fdesc">Anthracite frame + rope weave<br/>Taupe outdoor cushions, stackable</div>
+    </div>
+    <div class="furniture-item">
+      <div class="qty">2</div>
+      <div class="fname">Bar Stools</div>
+      <div class="fdesc">Counter height 65cm<br/>Matching rope weave style</div>
+    </div>
+    <div class="furniture-item">
+      <div class="qty">1</div>
+      <div class="fname">Lounge Chair</div>
+      <div class="fdesc">North-east corner accent piece<br/>Deep cushion for morning coffee</div>
+    </div>
+  </div>
+  <p style="margin-top: 20px; font-size: 0.9em; color: #888;">
+    <strong>Recommended brands:</strong> Manutti, Tribu (premium Belgian) &bull; Diphano, 4 Seasons Outdoor, Life Outdoor Living (mid-range)
+  </p>
+</section>
+
+<!-- BUDGET -->
+<section class="budget-section">
+  <h2>Budget Overview</h2>
+  <p style="color: #888; margin-bottom: 8px;">All prices include materials + labor/installation. Furniture prices include retail VAT (6%).</p>
+
+  <table class="budget-table">
+    <thead>
+      <tr>
+        <th>Component (material + labor)</th>
+        <th>Mid-Range</th>
+        <th>High-End</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Floor (screed + drainage + tiles, installed)</td>
+        <td>&euro;2,500 – 3,500</td>
+        <td>&euro;3,000 – 4,500</td>
+      </tr>
+      <tr>
+        <td>Pergola (bioclimatic louvered, installed)</td>
+        <td>&euro;5,000 – 7,000</td>
+        <td>&euro;8,000 – 12,000</td>
+      </tr>
+      <tr>
+        <td>Low west wall (4.80m) + teak ledge</td>
+        <td>&euro;1,200 – 1,800</td>
+        <td>&euro;1,500 – 2,200</td>
+      </tr>
+      <tr>
+        <td>Zip screens (2x motorized)</td>
+        <td>&euro;1,500 – 2,500</td>
+        <td>&euro;2,500 – 4,000</td>
+      </tr>
+      <tr>
+        <td>Electrical (heaters + LED + wiring + sockets)</td>
+        <td>&euro;1,200 – 1,800</td>
+        <td>&euro;1,800 – 2,500</td>
+      </tr>
+      <tr>
+        <td>Step renovation</td>
+        <td>&euro;300 – 500</td>
+        <td>&euro;500 – 800</td>
+      </tr>
+      <tr class="total">
+        <td><strong>Subtotal structure (excl. BTW)</strong></td>
+        <td><strong>&euro;11,700 – 17,100</strong></td>
+        <td><strong>&euro;17,300 – 26,000</strong></td>
+      </tr>
+      <tr>
+        <td>BTW 21% on construction</td>
+        <td>&euro;2,457 – 3,591</td>
+        <td>&euro;3,633 – 5,460</td>
+      </tr>
+      <tr class="total">
+        <td><strong>Structure incl. BTW</strong></td>
+        <td><strong>&euro;14,157 – 20,691</strong></td>
+        <td><strong>&euro;20,933 – 31,460</strong></td>
+      </tr>
+      <tr>
+        <td colspan="3" style="height: 8px; background: #f5f5f0; border: none;"></td>
+      </tr>
+      <tr>
+        <td>Furniture (table + 6 chairs + 2 stools + lounge)</td>
+        <td>&euro;3,000 – 5,000</td>
+        <td>&euro;5,000 – 10,000</td>
+      </tr>
+      <tr>
+        <td colspan="3" style="height: 8px; background: #f5f5f0; border: none;"></td>
+      </tr>
+      <tr class="total">
+        <td><strong>GRAND TOTAL incl. BTW</strong></td>
+        <td><strong>&euro;17,200 – 25,700</strong></td>
+        <td><strong>&euro;25,900 – 41,500</strong></td>
+      </tr>
+      <tr class="recommended">
+        <td><strong>Recommended mix</strong> <span class="rec-badge">BEST VALUE</span><br/><small style="color: #666;">Premium pergola + mid-range everything else</small></td>
+        <td colspan="2" style="text-align: center; font-size: 1.2em; font-weight: 700; color: #4a8c5c;">&euro;25,000 – 32,000 incl. BTW</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div style="margin-top: 24px; padding: 20px; background: white; border-radius: 10px; border-left: 4px solid #d4a76a;">
+    <h3 style="margin-bottom: 10px;">What's included vs. not included</h3>
+    <div style="display: flex; gap: 30px; flex-wrap: wrap; font-size: 0.9em;">
+      <div>
+        <p style="color: #4a8c5c; font-weight: 600; margin-bottom: 6px;">Included in estimates:</p>
+        <p style="color: #666;">All materials (pergola, tiles, screed, blocks, render, paint, teak, screens, heaters, LED, wiring)</p>
+        <p style="color: #666;">All labor (construction, tiling, rendering, electrical, pergola installation)</p>
+        <p style="color: #666;">Delivery of pergola and materials</p>
+        <p style="color: #666;">Rain/wind sensors, remote control</p>
+      </div>
+      <div>
+        <p style="color: #b55; font-weight: 600; margin-bottom: 6px;">NOT included:</p>
+        <p style="color: #666;">Garden restoration (if machinery damages lawn)</p>
+        <p style="color: #666;">Permit fees if needed (~&euro;50&ndash;100)</p>
+        <p style="color: #666;">Unexpected foundation work (if slab is structurally unsound)</p>
+        <p style="color: #666;">Cushion storage box (~&euro;100&ndash;200)</p>
+        <p style="color: #666;">BBQ side/prep table (~&euro;50&ndash;150)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="timeline-section">
+  <h2>Project Timeline</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="date">April 2026</div>
+      <div class="title">Get 3 contractor quotes + select contractor</div>
+      <div class="desc">On-site visits, measurements, material selection. Order pergola (4-6 week lead time).</div>
+    </div>
+    <div class="timeline-item">
+      <div class="date">May 2026</div>
+      <div class="title">Pergola manufacturing + floor preparation</div>
+      <div class="desc">While pergola is being built in factory: prepare concrete, pour screed, build west wall.</div>
+    </div>
+    <div class="timeline-item">
+      <div class="date">Early June 2026</div>
+      <div class="title">Floor tiling + wall rendering</div>
+      <div class="desc">Lay porcelain tiles. Render and paint the west wall. Install teak ledge. Install drain.</div>
+    </div>
+    <div class="timeline-item">
+      <div class="date">Mid June 2026</div>
+      <div class="title">Pergola installation</div>
+      <div class="desc">2–3 day installation. Attach to house wall, anchor posts, calibrate louvers & sensors.</div>
+    </div>
+    <div class="timeline-item">
+      <div class="date">Late June 2026</div>
+      <div class="title">Electrical + screens + finishing</div>
+      <div class="desc">Wire heaters, LED lights, outdoor sockets. Install zip screens. Step lighting. Final cleanup.</div>
+    </div>
+    <div class="timeline-item">
+      <div class="date">Early July 2026</div>
+      <div class="title">Furniture delivery + first dinner</div>
+      <div class="desc">Set up furniture. Fire up the BBQ. Open the louvers. Enjoy.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ALL DECISIONS & REASONING -->
+<section class="decisions-section">
+  <h2>All Decisions & Why</h2>
+  <p style="color: #888; margin-bottom: 24px;">Every design choice we made, the reasoning behind it, and what was rejected.</p>
+
+  <div class="decision">
+    <div class="q">Pergola type: Modern aluminium or extend existing roof?</div>
+    <div class="a">Decision: Modern bioclimatic aluminium pergola with motorized louvers</div>
+    <div class="why">Louvers give full control: open for sun and breeze, closed for rain. Flat profile at 3.33m gives generous headroom. Belgian-made brands (Renson, Brustor, Harol) are designed for this exact climate. Integrated drainage through hollow posts keeps everything clean. Likely exempt from building permit under Flemish "vrijgestelde handelingen" (under 40m&sup2;).</div>
+    <div class="rejected">Rejected: Extending existing pitched tile roof &mdash; would create a dark, low-ceiling overhang at the edges. Much heavier construction, more expensive, almost certainly needs a building permit. Clashes aesthetically between old tile and modern dining corner. Reduces the "open" feeling you want.</div>
+  </div>
+
+  <div class="decision">
+    <div class="q">Wind/rain protection: Screens only, or fixed wall + screens?</div>
+    <div class="a">Decision: Fixed 90cm low wall on west side + zip screens on both sides</div>
+    <div class="why">The west side gets both afternoon sun AND prevailing SW rain &mdash; it's the main problem side. A permanent 90cm wall gives rock-solid wind protection at sitting level, which you'll benefit from 9 months/year in Belgium. Above the wall: transparent PVC zip screen for rain days. North side: full-height mesh zip screen (less weather exposure, mainly wind). The wall doubles as a coffee bar with a teak ledge &mdash; a free bonus feature.</div>
+    <div class="rejected">Rejected: Screens only (no wall) &mdash; screens flap in wind when partially lowered, offer no thermal mass, collect dirt at ground level, and wear faster. A wall is permanent, maintenance-free, and gives structure to the space.</div>
+  </div>
+
+  <div class="decision">
+    <div class="q">Floor material: Porcelain tiles or composite decking?</div>
+    <div class="a">Decision: Large-format porcelain tiles (80&times;80cm, light grey, concrete look)</div>
+    <div class="why">You want a dining + coffee corner &mdash; that's an outdoor room, not a deck. Tiles reinforce the "room" feeling. Light grey brightens the corner (important with walls on two sides). Large format = fewer grout lines = cleaner look. Frost-proof, scratch-proof, zero maintenance, 30+ year lifespan. Easy to clean after BBQ grease and food spills.</div>
+    <div class="rejected">Rejected: Composite decking &mdash; feels more "terrace" than "room." Can be slippery when wet (cheap brands). Warps/fades over time despite marketing claims. Harder to clean under a dining table. More expensive per m&sup2; for quality brands.</div>
+  </div>
+
+  <div class="decision">
+    <div class="q">Heating: Ceiling-mounted in pergola frame or wall-mounted?</div>
+    <div class="a">Decision: 2&times; 2000W wall-mounted infrared panels on the east wall (Keuken side)</div>
+    <div class="why">Originally planned for the south wall, but the French window to the kitchen takes up most of that 3.80m wall &mdash; not enough solid brick for heaters. The east wall (4.80m of solid brick) has plenty of space. Mounted at ~2.5m height, angled down toward the dining area. At 3.33m ceiling height, wall-mounted is more efficient than ceiling-mounted (heat rises). Easier to install, maintain, and replace.</div>
+    <div class="rejected">Rejected: South wall (blocked by French window), ceiling-mounted (inefficient at this height, locked into pergola brand's ecosystem).</div>
+  </div>
+
+  <div class="decision">
+    <div class="q">Pergola color?</div>
+    <div class="a">Decision: Anthracite RAL 7016</div>
+    <div class="why">Your house has warm brown/red brick. Anthracite creates a clean, modern contrast without clashing. It recedes visually, letting the architecture speak. Industry standard &mdash; proven combination. Hides dirt and weathering better than lighter colors.</div>
+    <div class="rejected">Rejected: White &mdash; too stark against brick, shows dirt and algae quickly in Belgian weather. Other colors &mdash; risk looking dated or clashing with the brick.</div>
+  </div>
+
+  <div class="decision">
+    <div class="q">Floor tile color?</div>
+    <div class="a">Decision: Light grey, concrete look</div>
+    <div class="why">Brightens the space (critical in a corner with walls on two sides). On overcast Belgian days, dark tiles would feel like a cave. Concrete look bridges the traditional brick and modern pergola &mdash; neutral, timeless. Hides dust/footprints better than very light or very dark tiles.</div>
+    <div class="rejected">Rejected: Dark grey/anthracite tiles &mdash; would make the already-enclosed corner feel dark and small. Wood-look tiles &mdash; convincing ones are expensive, and they'd compete with the teak table and ledge.</div>
+  </div>
+
+  <div class="decision">
+    <div class="q">West wall finish?</div>
+    <div class="a">Decision: Rendered/stucco in white RAL 9010 with natural teak ledge on top</div>
+    <div class="why">A deliberately contrasting white wall reads as intentional design, not a patch job. If you try to match the existing brick, it will never match perfectly and look like you tried to hide the addition. White reflects light into the space. The teak ledge adds warmth, creates the coffee bar function, and ties into the dining table top.</div>
+    <div class="rejected">Rejected: Matching brick &mdash; would look like an awkward extension. Impossible to perfectly match aged brick. Looks like you're trying to hide the new construction rather than celebrating it.</div>
+  </div>
+
+  <div class="decision">
+    <div class="q">Furniture: Keep current set or buy new?</div>
+    <div class="a">Decision: All new furniture</div>
+    <div class="why">The current basic metal table and chairs don't belong in a renovated outdoor room. The investment in structure deserves furniture that matches. Teak top + anthracite aluminium legs ties into the overall palette. Rope weave chairs add texture and comfort that basic metal can't provide.</div>
+  </div>
+
+  <div class="decision">
+    <div class="q">Layout: Table against wall or centered?</div>
+    <div class="a">Decision: Rotated dining table (long axis N-S) + coffee bar on west wall + French window zone kept clear</div>
+    <div class="why">The porch is narrower (3.80m E-W) but deeper (4.80m N-S), so the table is rotated 90&deg; with the long axis running north-south to use the space best. The west wall ledge (now 4.80m long!) as coffee bar is a killer dual-purpose feature &mdash; morning coffee on 2 bar stools facing the garden. BBQ stays on east wall near the door to the living room. French window zone at the south end kept clear for opening. Lounge chair tucked in south-east corner beside (not blocking) the French window. Food flows directly from kitchen through French window to dining table.</div>
+  </div>
+
+  <div class="decision">
+    <div class="q">BBQ: Inside or outside the covered area?</div>
+    <div class="a">Decision: Inside, on the east wall near the kitchen door</div>
+    <div class="why">The louvered roof allows you to open louvers above the BBQ zone for smoke ventilation. Keeps the cook close to the table and the kitchen. No need to run outside in rain to flip burgers. Position near the door means easy kitchen access for prep and supplies.</div>
+  </div>
+
+  <div class="decision">
+    <div class="q">Budget approach?</div>
+    <div class="a">Decision: Premium pergola + mid-range everything else = &euro;18,000&ndash;22,000</div>
+    <div class="why">The pergola is the backbone &mdash; it determines how much you use the space. The difference between a &euro;6k and &euro;10k pergola is huge (better motors, sensors, integration, durability). Tiles at &euro;45/m&sup2; perform identically to &euro;75/m&sup2; ones. Furniture wears out in 10-15 years anyway &mdash; mid-range is the smart play. Heaters: Burda at &euro;300/unit performs as well as &euro;600 units.</div>
+  </div>
+
+  <div class="decision">
+    <div class="q">Greenery and planting?</div>
+    <div class="a">Decision: None for now &mdash; keep it clean and minimal</div>
+    <div class="why">Smart choice. Planters and climbing plants can always be added later once you've lived with the space and know where they'd work best. Climbing plants on pergola posts (jasmine, wisteria) are beautiful but require maintenance and can stain the aluminium frame. Start clean, add later if desired.</div>
+  </div>
+</section>
+
+<!-- DETAILED SPECIFICATIONS -->
+<section class="specs-section">
+  <h2>Detailed Specifications</h2>
+
+  <div class="spec-group">
+    <h3>1. Floor Construction</h3>
+    <div class="spec-row"><span class="label">Existing base</span><span class="value">Concrete slab (cracked, uneven &mdash; usable as base)</span></div>
+    <div class="spec-row"><span class="label">Preparation</span><span class="value">Clean, repair cracks, apply bonding primer</span></div>
+    <div class="spec-row"><span class="label">Leveling</span><span class="value">Self-leveling screed, 3&ndash;5cm thickness</span></div>
+    <div class="spec-row"><span class="label">Slope</span><span class="value">1.5&ndash;2% away from house walls (toward NW corner)</span></div>
+    <div class="spec-row"><span class="label">Drainage</span><span class="value">ACO-style linear drain along north edge at post line</span></div>
+    <div class="spec-row"><span class="label">Tiles</span><span class="value">Frost-proof porcelain, rectified, 80&times;80cm, R11 anti-slip</span></div>
+    <div class="spec-row"><span class="label">Tile finish</span><span class="value">Concrete/stone look, light grey</span></div>
+    <div class="spec-row"><span class="label">Installation</span><span class="value">Flexible outdoor adhesive + outdoor-rated grout</span></div>
+    <div class="spec-row"><span class="label">Step from door</span><span class="value">Current 25cm &rarr; ~18&ndash;20cm after buildup (screed + tile = 5&ndash;7cm)</span></div>
+    <div class="spec-row"><span class="label">Step design</span><span class="value">Option: split into 2&times;10cm steps with landing for comfort</span></div>
+    <div class="spec-row"><span class="label">Step lighting</span><span class="value">LED strip under step edge for night visibility</span></div>
+    <div class="spec-row"><span class="label">Tile brands</span><span class="value">Mid: Ragno, Cercom | High: Mirage, Marazzi (Italian premium)</span></div>
+  </div>
+
+  <div class="spec-group">
+    <h3>2. Pergola Structure</h3>
+    <div class="spec-row"><span class="label">Type</span><span class="value">Bioclimatic louvered pergola (aluminium)</span></div>
+    <div class="spec-row"><span class="label">Dimensions</span><span class="value">3.80m (E-W) &times; 4.80m (N-S) &mdash; matches existing slab</span></div>
+    <div class="spec-row"><span class="label">Height at wall</span><span class="value">3.33m (attachment to house)</span></div>
+    <div class="spec-row"><span class="label">Height at posts</span><span class="value">~3.00m (slight slope for water drainage)</span></div>
+    <div class="spec-row"><span class="label">Louver rotation</span><span class="value">0&ndash;150&deg;, motorized, remote/app controlled</span></div>
+    <div class="spec-row"><span class="label">Waterproof</span><span class="value">Yes, when fully closed (rubber seals between louvers)</span></div>
+    <div class="spec-row"><span class="label">Rainwater drainage</span><span class="value">Hidden inside hollow aluminium posts</span></div>
+    <div class="spec-row"><span class="label">Sensors</span><span class="value">Rain sensor (auto-close) + wind sensor (auto-close at high speed)</span></div>
+    <div class="spec-row"><span class="label">Posts</span><span class="value">2 freestanding (NW + NE corners), 150&times;150mm or 200&times;200mm</span></div>
+    <div class="spec-row"><span class="label">Post anchoring</span><span class="value">Heavy-duty base plates bolted to concrete slab</span></div>
+    <div class="spec-row"><span class="label">Color</span><span class="value">Anthracite RAL 7016</span></div>
+    <div class="spec-row"><span class="label">Brand (high-end)</span><span class="value">Renson Camargue or Algarve &mdash; Belgian, gold standard</span></div>
+    <div class="spec-row"><span class="label">Brand (mid-range)</span><span class="value">Brustor B-200 or Harol Lapure &mdash; Belgian, excellent quality</span></div>
+    <div class="spec-row"><span class="label">LED lighting</span><span class="value">Integrated warm white strips (2700K) in frame, dimmable</span></div>
+    <div class="spec-row"><span class="label">Warranty</span><span class="value">Typically 5&ndash;10 years on structure, 2&ndash;5 on motors</span></div>
+  </div>
+
+  <div class="spec-group">
+    <h3>3. West Wall + Coffee Bar</h3>
+    <div class="spec-row"><span class="label">Construction</span><span class="value">Concrete block wall on existing slab edge</span></div>
+    <div class="spec-row"><span class="label">Height</span><span class="value">90cm from finished floor level</span></div>
+    <div class="spec-row"><span class="label">Thickness</span><span class="value">~15cm (concrete block)</span></div>
+    <div class="spec-row"><span class="label">Length</span><span class="value">4.80m (full west side, post to house wall)</span></div>
+    <div class="spec-row"><span class="label">Exterior finish</span><span class="value">Smooth stucco/render, painted white RAL 9010</span></div>
+    <div class="spec-row"><span class="label">Paint</span><span class="value">Exterior masonry paint (e.g., Sikkens, Levis Facade)</span></div>
+    <div class="spec-row"><span class="label">Top ledge</span><span class="value">40cm deep &times; 4.80m long hardwood plank</span></div>
+    <div class="spec-row"><span class="label">Ledge wood</span><span class="value">Iroko or teak &mdash; naturally weather-resistant</span></div>
+    <div class="spec-row"><span class="label">Ledge finish</span><span class="value">Annual oiling recommended (teak oil or hardwood oil)</span></div>
+    <div class="spec-row"><span class="label">Function</span><span class="value">Wind barrier + coffee bar surface + candle/planter shelf</span></div>
+  </div>
+
+  <div class="spec-group">
+    <h3>4. Zip Screens</h3>
+    <div class="spec-row"><span class="label">West side type</span><span class="value">Transparent PVC (see-through, blocks rain + wind + UV)</span></div>
+    <div class="spec-row"><span class="label">West side drop</span><span class="value">~2.10m (pergola beam to top of low wall)</span></div>
+    <div class="spec-row"><span class="label">North side type</span><span class="value">Mesh screen (blocks wind + some sun, allows airflow)</span></div>
+    <div class="spec-row"><span class="label">North side drop</span><span class="value">~3.00m (full height, pergola beam to floor)</span></div>
+    <div class="spec-row"><span class="label">Alternative north</span><span class="value">Transparent PVC also possible for full rain protection</span></div>
+    <div class="spec-row"><span class="label">Motor</span><span class="value">Motorized, remote controlled (same remote as pergola)</span></div>
+    <div class="spec-row"><span class="label">Guides</span><span class="value">Zip-guided (no flapping in wind, unlike curtain-style)</span></div>
+    <div class="spec-row"><span class="label">Frame color</span><span class="value">Anthracite (matches pergola)</span></div>
+    <div class="spec-row"><span class="label">Retracted</span><span class="value">Rolls up into cassette hidden in pergola frame</span></div>
+    <div class="spec-row"><span class="label">Brand (high-end)</span><span class="value">Renson Fixscreen &mdash; best wind resistance, silent</span></div>
+    <div class="spec-row"><span class="label">Brand (mid-range)</span><span class="value">Brustor, Harol, or Warema zip screens</span></div>
+  </div>
+
+  <div class="spec-group">
+    <h3>5. Electrical & Comfort</h3>
+    <div class="spec-row"><span class="label">Heaters</span><span class="value">2&times; 2000W short-wave infrared, wall-mounted on east wall (Keuken side)</span></div>
+    <div class="spec-row"><span class="label">Heater height</span><span class="value">~2.5m, angled down toward dining area</span></div>
+    <div class="spec-row"><span class="label">Heater brands</span><span class="value">Burda Term2000, Solamagic ECO+, Heatstrip</span></div>
+    <div class="spec-row"><span class="label">Heater circuit</span><span class="value">Dedicated 16A circuit from fuse box</span></div>
+    <div class="spec-row"><span class="label">LED lighting</span><span class="value">Warm white 2700K strips in pergola frame, dimmable</span></div>
+    <div class="spec-row"><span class="label">Step light</span><span class="value">LED strip under door step edge (safety)</span></div>
+    <div class="spec-row"><span class="label">Accent light</span><span class="value">Optional: 1&ndash;2 wall sconces on east wall</span></div>
+    <div class="spec-row"><span class="label">Sockets</span><span class="value">2&times; waterproof outdoor sockets on east wall</span></div>
+    <div class="spec-row"><span class="label">Motor circuit</span><span class="value">Separate circuit for pergola motors + screens</span></div>
+    <div class="spec-row"><span class="label">Wiring</span><span class="value">Concealed in wall channels or pergola frame</span></div>
+    <div class="spec-row"><span class="label">Control</span><span class="value">Single remote for louvers, screens, lights &mdash; or app (Renson)</span></div>
+    <div class="spec-row"><span class="label">Season extension</span><span class="value">April through October with heaters (vs May&ndash;September without)</span></div>
+  </div>
+
+  <div class="spec-group">
+    <h3>6. Furniture Specifications</h3>
+    <div class="spec-row"><span class="label">Dining table</span><span class="value">Extendable: 180&times;100cm &rarr; 240&times;100cm</span></div>
+    <div class="spec-row"><span class="label">Table material</span><span class="value">Teak top + anthracite aluminium frame/legs</span></div>
+    <div class="spec-row"><span class="label">Table seating</span><span class="value">6 standard, 8 extended (with head chairs)</span></div>
+    <div class="spec-row"><span class="label">Dining chairs (6x)</span><span class="value">Anthracite aluminium + charcoal rope weave</span></div>
+    <div class="spec-row"><span class="label">Chair cushions</span><span class="value">Warm grey/taupe outdoor fabric (removable, washable)</span></div>
+    <div class="spec-row"><span class="label">Chairs stackable</span><span class="value">Yes (preferred for flexibility)</span></div>
+    <div class="spec-row"><span class="label">Bar stools (2x)</span><span class="value">Counter height 65cm (for 90cm wall/bar)</span></div>
+    <div class="spec-row"><span class="label">Stool style</span><span class="value">Same rope weave, no back or low back</span></div>
+    <div class="spec-row"><span class="label">Lounge chair (1x)</span><span class="value">North-east corner, deep cushion, same style family</span></div>
+    <div class="spec-row"><span class="label">Premium brands</span><span class="value">Manutti (BE), Tribu (BE) &mdash; &euro;5k&ndash;10k for full set</span></div>
+    <div class="spec-row"><span class="label">Mid-range brands</span><span class="value">4 Seasons Outdoor, Diphano (BE), Life &mdash; &euro;3k&ndash;5k</span></div>
+    <div class="spec-row"><span class="label">Optional</span><span class="value">Small stainless steel BBQ side/prep table</span></div>
+  </div>
+</section>
+
+<!-- SITE ANALYSIS -->
+<section style="background: white;">
+  <h2>Site Analysis — Why This Design Solves Your Problems</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Problem: Unusable in rain</h3>
+      <p><strong>Current:</strong> Just a small roof overhang &mdash; rain blows in from every direction, especially the prevailing SW rain through the west opening.</p>
+      <p style="color: #4a8c5c; margin-top: 10px;"><strong>Solution:</strong> Louvered roof covers 100% of the area when closed. Transparent PVC zip screen on the west blocks sideways rain. Linear drain catches runoff. You can eat in a downpour.</p>
+    </div>
+    <div class="card">
+      <h3>Problem: Unusable in direct sun</h3>
+      <p><strong>Current:</strong> West-facing opening gets brutal afternoon sun (15:00&ndash;21:00 in summer). No shade whatsoever.</p>
+      <p style="color: #4a8c5c; margin-top: 10px;"><strong>Solution:</strong> Louvers can be angled to block sun while allowing breeze. Low wall provides additional shade at sitting level. On extreme days, the mesh zip screen on the north side also reduces glare.</p>
+    </div>
+    <div class="card">
+      <h3>Problem: Unusable in cold</h3>
+      <p><strong>Current:</strong> Open to wind from all sides. No heating. Belgian spring/autumn evenings are 8&ndash;14&deg;C.</p>
+      <p style="color: #4a8c5c; margin-top: 10px;"><strong>Solution:</strong> Fixed low wall blocks constant westerly wind at body level. Zip screens close off the space. 4000W of infrared heating. This combination makes the porch comfortable from April through October &mdash; doubling your usable months.</p>
+    </div>
+    <div class="card">
+      <h3>Bonus: Perfect kitchen-to-table flow</h3>
+      <p><strong>The French window on the south wall connects to the Living room.</strong> The door on the east wall leads to the Keuken (kitchen). This gives you two access points &mdash; guests flow from the living room through the French window, while food and drinks come from the kitchen through the east door.</p>
+      <p style="color: #4a8c5c; margin-top: 10px;"><strong>This also means:</strong> The BBQ is right next to the kitchen door on the east wall &mdash; perfect for grabbing ingredients and prep. On warm days, open the French window fully and the living room extends seamlessly into the outdoor dining space. The porch becomes the link between kitchen and living.</p>
+    </div>
+    <div class="card">
+      <h3>Problem: No proper floor</h3>
+      <p><strong>Current:</strong> Cracked, uneven concrete with grass growing up to the house. Looks neglected, puddles form.</p>
+      <p style="color: #4a8c5c; margin-top: 10px;"><strong>Solution:</strong> Self-leveling screed creates a perfect flat base. Porcelain tiles over top with a built-in drainage slope. Linear drain at the edge catches water. The 25cm step is reduced to ~18cm with an LED-lit edge.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERT TIPS -->
+<section class="tips-section">
+  <h2>Expert Tips & Warnings</h2>
+  <div class="tip-grid">
+    <div class="tip warning">
+      <h4>Watch out: Pergola lead times</h4>
+      <p>Belgian pergola manufacturers have 4&ndash;8 week lead times, and this stretches to 10&ndash;12 weeks in peak season (April&ndash;June). Order by end of April at the latest. If you wait until May, you risk missing summer.</p>
+    </div>
+    <div class="tip warning">
+      <h4>Watch out: Tile frost resistance</h4>
+      <p>Not all porcelain tiles are frost-proof. Insist on tiles rated for outdoor/frost use (look for the snowflake symbol or "vorstbestendig" on the box). Regular indoor tiles will crack in Belgian winters.</p>
+    </div>
+    <div class="tip warning">
+      <h4>Watch out: Drainage is everything</h4>
+      <p>Without proper slope and drainage, water will pool against your house wall and cause damp problems. The 1.5&ndash;2% slope AWAY from the house + the linear drain is non-negotiable. Don't let a contractor skip this.</p>
+    </div>
+    <div class="tip warning">
+      <h4>Watch out: Electrical capacity</h4>
+      <p>2&times; 2000W heaters = 4000W. That needs a dedicated 16A circuit. Have your electrician verify your fuse box has capacity BEFORE the build starts. Adding a circuit later means opening up finished walls.</p>
+    </div>
+    <div class="tip pro">
+      <h4>Pro tip: One contractor, not five</h4>
+      <p>Look for a contractor who is a certified Renson or Brustor dealer AND does general construction. They can handle the full project: floor, wall, pergola, screens, electrical. One point of contact, one warranty, no finger-pointing between trades.</p>
+    </div>
+    <div class="tip pro">
+      <h4>Pro tip: Get the 2-step landing</h4>
+      <p>The 18&ndash;20cm single step from door to porch is manageable but not ideal for daily use (especially carrying plates/drinks). Splitting it into 2 steps of ~10cm each with a small landing makes it much safer and more comfortable. Small investment, big quality-of-life improvement.</p>
+    </div>
+    <div class="tip pro">
+      <h4>Pro tip: Cushion storage</h4>
+      <p>Outdoor cushions need dry storage. Consider adding a weatherproof cushion box (e.g., Keter) tucked against the south wall near the lounge chair. Or bring cushions in through the kitchen door &mdash; it's right there.</p>
+    </div>
+    <div class="tip pro">
+      <h4>Pro tip: Future-proof the wiring</h4>
+      <p>While the walls are open for electrical work, run extra conduit for: a future outdoor speaker, a future camera, or a future motorized awning. Running empty conduit now costs &euro;50. Doing it later means breaking open finished walls.</p>
+    </div>
+    <div class="tip pro">
+      <h4>Pro tip: Teak maintenance is easy</h4>
+      <p>Teak naturally weathers to silver-grey if left untreated. This can look beautiful and is zero-maintenance. If you prefer the golden-brown color, apply teak oil once per year (spring). Both approaches are fine &mdash; it's purely aesthetic.</p>
+    </div>
+    <div class="tip pro">
+      <h4>Pro tip: BBQ smoke ventilation</h4>
+      <p>When BBQing under the pergola, open the louvers directly above the BBQ area to ~45&deg;. This creates a chimney effect &mdash; smoke rises and escapes while the rest of the roof stays closed. Works perfectly for both gas and charcoal.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PERMIT NOTES -->
+<section style="background: #f5f5f0;">
+  <h2>Permit & Legal Notes (Flanders)</h2>
+  <div class="spec-group">
+    <h3>Vrijgestelde Handelingen (Exempt Works)</h3>
+    <p style="color: #666; margin-bottom: 16px;">Under Flemish building regulations, an attached open pergola is typically <strong>exempt from a building permit</strong> if all of the following conditions are met:</p>
+    <div class="spec-row"><span class="label">Total annex area</span><span class="value">&le; 40m&sup2; (yours: 18.24m&sup2; &mdash; well under)</span></div>
+    <div class="spec-row"><span class="label">Location</span><span class="value">Rear garden, not front facade</span></div>
+    <div class="spec-row"><span class="label">Max height</span><span class="value">Aligned with existing roof gutter line</span></div>
+    <div class="spec-row"><span class="label">Setback</span><span class="value">Minimum distance from property line per local RUP/BPA</span></div>
+    <div class="spec-row"><span class="label">The low wall</span><span class="value">May be considered a "constructie" &mdash; confirm with gemeente</span></div>
+    <p style="color: #b55; margin-top: 16px; font-size: 0.9em;"><strong>Action required:</strong> Verify with Gemeente Zoersel (Dienst Omgeving) before starting. An experienced local contractor will know the rules. Some gemeenten have stricter local rules (BPA/RUP) than the Flemish defaults.</p>
+  </div>
+</section>
+
+<!-- CONTRACTOR CHECKLIST -->
+<section class="contractor-section">
+  <h2>Questions to Ask Contractors</h2>
+  <p style="color: #888; margin-bottom: 8px;">Print this checklist and bring it to every on-site visit.</p>
+
+  <div class="spec-group">
+    <h3>About the Pergola</h3>
+    <ul class="checklist">
+      <li>Which brands do you install? Are you a certified dealer (Renson/Brustor/Harol)?</li>
+      <li>What is the current lead time for manufacturing and delivery?</li>
+      <li>Is the price all-inclusive (delivery, installation, sensors, remote, LED)?</li>
+      <li>What warranty do you offer on the structure, motors, and louvers?</li>
+      <li>Can you integrate zip screens from the same brand, or are they separate?</li>
+      <li>How do you handle rainwater drainage from the pergola posts? Connected to existing drainage?</li>
+      <li>What happens if a motor fails &mdash; how is it accessed and replaced?</li>
+    </ul>
+  </div>
+
+  <div class="spec-group">
+    <h3>About the Floor</h3>
+    <ul class="checklist">
+      <li>Will you inspect the existing concrete slab for structural integrity?</li>
+      <li>What screed thickness do you recommend on top of the existing concrete?</li>
+      <li>How will you ensure the 1.5&ndash;2% drainage slope?</li>
+      <li>What type of linear drain do you install, and where does it connect?</li>
+      <li>Do you supply the tiles, or should we buy separately?</li>
+      <li>Can you build a 2-step landing at the kitchen door?</li>
+    </ul>
+  </div>
+
+  <div class="spec-group">
+    <h3>About the Low Wall</h3>
+    <ul class="checklist">
+      <li>What foundation does the 90cm wall need on the existing slab?</li>
+      <li>How will you waterproof the wall-to-slab junction?</li>
+      <li>Can you source and install the teak/iroko ledge, or do we arrange that?</li>
+      <li>How many coats of render + paint do you apply?</li>
+    </ul>
+  </div>
+
+  <div class="spec-group">
+    <h3>General</h3>
+    <ul class="checklist">
+      <li>Can you handle the full project (floor + wall + pergola + electrical)?</li>
+      <li>Do you check permit requirements with the gemeente, or should we?</li>
+      <li>What is your estimated total timeline from start to finish?</li>
+      <li>Do you offer a fixed-price quote, or are there potential extras?</li>
+      <li>Can you provide references from similar projects in the area?</li>
+      <li>What is your payment schedule (deposit, milestones, final)?</li>
+      <li>Do you provide after-sales support for the pergola (annual check, motor issues)?</li>
+    </ul>
+  </div>
+</section>
+
+<!-- MAINTENANCE -->
+<section style="background: white;">
+  <h2>Annual Maintenance Guide</h2>
+  <div class="tip-grid">
+    <div class="tip">
+      <h4>Pergola (1x per year, spring)</h4>
+      <p>Rinse aluminium frame with water + mild soap. Check louver seals for debris. Lubricate moving parts if the manufacturer recommends it. Test rain/wind sensors. Clean drainage channels inside posts (flush with water).</p>
+    </div>
+    <div class="tip">
+      <h4>Zip Screens (1x per year)</h4>
+      <p>Wipe the fabric/PVC with a damp cloth + mild soap. Check the zip guides for smooth operation. Never use high-pressure washer on screens. Retract fully during extended periods of non-use.</p>
+    </div>
+    <div class="tip">
+      <h4>Porcelain Tiles (as needed)</h4>
+      <p>Sweep regularly. Mop with water + pH-neutral cleaner. Pressure wash once a year on low setting. Check grout lines annually &mdash; re-grout any cracks immediately to prevent water ingress.</p>
+    </div>
+    <div class="tip">
+      <h4>Teak Ledge (1x per year, optional)</h4>
+      <p>If you want to maintain the golden color: sand lightly + apply teak oil in spring. If you prefer the silver-grey patina: do nothing. Both are valid and beautiful approaches.</p>
+    </div>
+    <div class="tip">
+      <h4>Rendered Wall (every 2&ndash;3 years)</h4>
+      <p>Touch up paint where needed. Inspect for cracks after winter (freeze-thaw). Clean algae/moss with appropriate outdoor cleaner if north-facing side gets green.</p>
+    </div>
+    <div class="tip">
+      <h4>IR Heaters (check annually)</h4>
+      <p>Wipe glass element when cold. Check mounting brackets for tightness. Test before the season starts. These are essentially maintenance-free but check connections.</p>
+    </div>
+  </div>
+</section>
+
+<!-- NEXT STEPS -->
+<div class="next-section">
+  <h2>Next Steps</h2>
+  <div class="steps">
+    <div class="step">
+      <div class="num">1</div>
+      <div class="stitle">Get Quotes</div>
+      <div class="sdesc">Contact 3 certified pergola dealers in the Antwerp/Kempen area for on-site quotes</div>
+    </div>
+    <div class="step">
+      <div class="num">2</div>
+      <div class="stitle">Check Permits</div>
+      <div class="sdesc">Confirm with Gemeente Zoersel — likely exempt under "vrijgestelde handelingen"</div>
+    </div>
+    <div class="step">
+      <div class="num">3</div>
+      <div class="stitle">Visit Showroom</div>
+      <div class="sdesc">See a Renson Camargue or Brustor B-200 in action — experience the louvers live</div>
+    </div>
+    <div class="step">
+      <div class="num">4</div>
+      <div class="stitle">Order by April</div>
+      <div class="sdesc">Lock in the pergola order by end of April to be ready for summer</div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  Porch Renovation Concept &bull; Bliznakov Residence, Zoersel &bull; March 2026
+</footer>
+
+</body>
+</html>
